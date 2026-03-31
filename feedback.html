@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komentet - Biblioteka "Arif Halil Sulaj"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="school-logo">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <div class="school-info">
+                    <h1>Gjimnazi "Arif Halil Sulaj"</h1>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Mamuras</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Kryefaqja</a></li>
+                    <li><a href="librat.html">Librat</a></li>
+                    <li><a href="autoret.html">Autorët</a></li>
+                    <li><a href="feedback.html" class="active">Komentet</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="rregullat.html">Rregullat</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="feedback-page">
+        <div class="container">
+            <h1 class="page-title">Vlerësimet dhe Komentet</h1>
+            <p class="page-subtitle">Ndani mendimet tuaja për librat që keni lexuar</p>
+
+            <div class="feedback-layout">
+                <!-- Form Section -->
+                <section class="feedback-form-section">
+                    <div class="form-card">
+                        <h2><i class="fas fa-pen-fancy"></i> Lini një Koment</h2>
+                        <form id="feedbackForm">
+                            <div class="form-group">
+                                <label for="feedbackName">Emri juaj:</label>
+                                <input type="text" id="feedbackName" required placeholder="Shkruani emrin tuaj">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="feedbackBook">Libri:</label>
+                                <select id="feedbackBook" required>
+                                    <option value="">Zgjidhni një libër...</option>
+                                    <option value="Gjenerali i Ushtrisë së Vdekur">Gjenerali i Ushtrisë së Vdekur - Ismail Kadare</option>
+                                    <option value="Lahuta e Malcis">Lahuta e Malcis - Gjergj Fishta</option>
+                                    <option value="Prilli i Thyer">Prilli i Thyer - Ismail Kadare</option>
+                                    <option value="Vepra të Zgjedhura - Naim Frashëri">Vepra të Zgjedhura - Naim Frashëri</option>
+                                    <option value="Republika">Republika - Platon</option>
+                                    <option value="Kronikë në Gur">Kronikë në Gur - Ismail Kadare</option>
+                                    <option value="Pallati i Ëndrrave">Pallati i Ëndrrave - Ismail Kadare</option>
+                                    <option value="Lulet e Verës">Lulet e Verës - Ndre Mjeda</option>
+                                    <option value="Nikomakut Etika">Nikomakut Etika - Aristoteli</option>
+                                    <option value="Doruntinë">Doruntinë - Ismail Kadare</option>
+                                    <option value="Motër mos qaj">Motër mos qaj - Ali Asllani</option>
+                                    <option value="Kritika e Arsyes së Pastër">Kritika e Arsyes së Pastër - Immanuel Kant</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Vlerësimi:</label>
+                                <div class="rating-input">
+                                    <input type="radio" id="star5" name="rating" value="5">
+                                    <label for="star5"><i class="fas fa-star"></i></label>
+                                    <input type="radio" id="star4" name="rating" value="4">
+                                    <label for="star4"><i class="fas fa-star"></i></label>
+                                    <input type="radio" id="star3" name="rating" value="3">
+                                    <label for="star3"><i class="fas fa-star"></i></label>
+                                    <input type="radio" id="star2" name="rating" value="2">
+                                    <label for="star2"><i class="fas fa-star"></i></label>
+                                    <input type="radio" id="star1" name="rating" value="1">
+                                    <label for="star1"><i class="fas fa-star"></i></label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="feedbackText">Komenti juaj:</label>
+                                <textarea id="feedbackText" rows="5" required placeholder="Shkruani mendimin tuaj për librin..."></textarea>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i> Dërgo Komentin
+                            </button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Reviews Section -->
+                <section class="reviews-section">
+                    <h2><i class="fas fa-comments"></i> Komentet e Fundit</h2>
+                    <div class="reviews-list" id="reviewsList">
+                        <!-- Review 1 -->
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">AS</div>
+                                    <div>
+                                        <h4>Ana Shkurti</h4>
+                                        <span class="review-class">XI-A</span>
+                                    </div>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="review-book">
+                                <i class="fas fa-book"></i> Gjenerali i Ushtrisë së Vdekur - Ismail Kadare
+                            </div>
+                            <p class="review-text">"Një nga librat më të bukur që kam lexuar ndonjëherë. Kadare ka një mënyrë unike të të treguarit historisë. Gjenerali që kthehet për të mbledhur kockat e ushtarëve është një metaforë e fuqishme për kujtesën dhe harresën."</p>
+                            <span class="review-date">15 Mars 2026</span>
+                        </article>
+
+                        <!-- Review 2 -->
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">MB</div>
+                                    <div>
+                                        <h4>Marko Bala</h4>
+                                        <span class="review-class">XII-B</span>
+                                    </div>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="review-book">
+                                <i class="fas fa-book"></i> Lahuta e Malcis - Gjergj Fishta
+                            </div>
+                            <p class="review-text">"Epopeja e Fishtës është monumentale. Vargjet kanë një tingull që të kujton malësorët dhe trimërinë e tyre. Pak e vështirë për t'u lexuar në fillim, por ia vlen çdo përpjekje."</p>
+                            <span class="review-date">10 Mars 2026</span>
+                        </article>
+
+                        <!-- Review 3 -->
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">EK</div>
+                                    <div>
+                                        <h4>Era Kola</h4>
+                                        <span class="review-class">XI-C</span>
+                                    </div>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="review-book">
+                                <i class="fas fa-book"></i> Prilli i Thyer - Ismail Kadare
+                            </div>
+                            <p class="review-text">"Dashuria e ndaluar mes Agoit dhe Erenës është kaq e bukur dhe e trishtuar njëkohësisht. Kadare di të përshkruajë emocionet në mënyrë magjepsëse. E rekomandoj shumë!"</p>
+                            <span class="review-date">5 Mars 2026</span>
+                        </article>
+
+                        <!-- Review 4 -->
+                        <article class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">DL</div>
+                                    <div>
+                                        <h4>Dritan Lleshi</h4>
+                                        <span class="review-class">XII-A</span>
+                                    </div>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="review-book">
+                                <i class="fas fa-book"></i> Republika - Platon
+                            </div>
+                            <p class="review-text">"Filozofia e Platonit është e thellë. Miti i shpellës më ndryshoi mënyrën e të shikuarit të botës. Disa pjesë janë komplekse, por diskutimi për drejtësinë është i pavlefshëm."</p>
+                            <span class="review-date">1 Mars 2026</span>
+                        </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Biblioteka "Arif Halil Sulaj"</h4>
+                    <p>Promovimi i leximit dhe kulturës shqiptare.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Lidhje të Shpejta</h4>
+                    <ul>
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="librat.html">Librat</a></li>
+                        <li><a href="autoret.html">Autorët</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-envelope"></i> biblioteka@arifhalilsulaj.edu.al</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gjimnazi "Arif Halil Sulaj" - Mamuras</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

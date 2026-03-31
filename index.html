@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteka - Gjimnazi "Arif Halil Sulaj"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="school-logo">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <div class="school-info">
+                    <h1>Gjimnazi "Arif Halil Sulaj"</h1>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Mamuras</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Kryefaqja</a></li>
+                    <li><a href="librat.html">Librat</a></li>
+                    <li><a href="autoret.html">Autorët</a></li>
+                    <li><a href="feedback.html">Komentet</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="rregullat.html">Rregullat</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Biblioteka Shkollore</h2>
+            <p class="hero-subtitle">Hapësira e dijes, letërsisë dhe kulturës shqiptare</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Libra</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Autorë</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Kategori</span>
+                </div>
+            </div>
+            <a href="librat.html" class="cta-button">Eksploro Librat <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image">
+            <div class="book-stack">
+                <div class="book book-1"></div>
+                <div class="book book-2"></div>
+                <div class="book book-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section class="featured-books">
+        <div class="container">
+            <h2 class="section-title">Libra të Veçantë</h2>
+            <p class="section-subtitle">Zbuloni veprat më të rëndësishme të letërsisë shqiptare dhe botërore</p>
+            
+            <div class="books-grid" id="featuredBooks">
+                <!-- Libri 1 -->
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);">
+                        <span class="book-spine"></span>
+                        <div class="book-title-overlay">Gjenerali i Ushtrisë së Vdekur</div>
+                    </div>
+                    <div class="book-info">
+                        <h3>Gjenerali i Ushtrisë së Vdekur</h3>
+                        <p class="author"><i class="fas fa-user-edit"></i> Ismail Kadare</p>
+                        <p class="year"><i class="fas fa-calendar"></i> 1963</p>
+                        <p class="summary">Një nga veprat më të njohura të Kadaresë, që tregon historinë e një gjenerali italian që kthehet në Shqipëri për të mbledhur kockat e ushtarëve të vdekur gjatë luftës.</p>
+                        <div class="book-meta">
+                            <span class="category-tag roman">Roman</span>
+                            <span class="category-tag letersi-shqiptare">Letërsi Shqiptare</span>
+                        </div>
+                        <button class="borrow-btn" onclick="openBorrowModal('Gjenerali i Ushtrisë së Vdekur', 'Ismail Kadare')">
+                            <i class="fas fa-hand-holding-heart"></i> Huazo
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Libri 2 -->
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);">
+                        <span class="book-spine"></span>
+                        <div class="book-title-overlay">Lahuta e Malcis</div>
+                    </div>
+                    <div class="book-info">
+                        <h3>Lahuta e Malcis</h3>
+                        <p class="author"><i class="fas fa-user-edit"></i> Gjergj Fishta</p>
+                        <p class="year"><i class="fas fa-calendar"></i> 1937</p>
+                        <p class="summary">Epopeja kombëtare shqiptare, një vepër monumentale në vargje që përshkruan historinë dhe kulturën shqiptare përmes ciklit të kreshnikëve.</p>
+                        <div class="book-meta">
+                            <span class="category-tag poezi">Poezi</span>
+                            <span class="category-tag letersi-shqiptare">Letërsi Shqiptare</span>
+                        </div>
+                        <button class="borrow-btn" onclick="openBorrowModal('Lahuta e Malcis', 'Gjergj Fishta')">
+                            <i class="fas fa-hand-holding-heart"></i> Huazo
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Libri 3 -->
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);">
+                        <span class="book-spine"></span>
+                        <div class="book-title-overlay">Prilli i Thyer</div>
+                    </div>
+                    <div class="book-info">
+                        <h3>Prilli i Thyer</h3>
+                        <p class="author"><i class="fas fa-user-edit"></i> Ismail Kadare</p>
+                        <p class="year"><i class="fas fa-calendar"></i> 1978</p>
+                        <p class="summary">Roman që trajton temën e dashurisë së ndaluar në një shoqëri të rreptë, duke përdorur metaforën e pranverës që nuk arrin të plotësohet.</p>
+                        <div class="book-meta">
+                            <span class="category-tag roman">Roman</span>
+                            <span class="category-tag letersi-shqiptare">Letërsi Shqiptare</span>
+                        </div>
+                        <button class="borrow-btn" onclick="openBorrowModal('Prilli i Thyer', 'Ismail Kadare')">
+                            <i class="fas fa-hand-holding-heart"></i> Huazo
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Libri 4 -->
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #4A0E0E 0%, #8B0000 100%);">
+                        <span class="book-spine"></span>
+                        <div class="book-title-overlay">Përmbledhje Poezi</div>
+                    </div>
+                    <div class="book-info">
+                        <h3>Vepra të Zgjedhura</h3>
+                        <p class="author"><i class="fas fa-user-edit"></i> Naim Frashëri</p>
+                        <p class="year"><i class="fas fa-calendar"></i> 1886-1900</p>
+                        <p class="summary">Përmbledhje e poezive më të bukura të Naim Frashërit, poetit kombëtar shqiptar, përfshirë "Bagëti e Bujqësinë" dhe "Qerbelaja".</p>
+                        <div class="book-meta">
+                            <span class="category-tag poezi">Poezi</span>
+                            <span class="category-tag letersi-shqiptare">Letërsi Shqiptare</span>
+                        </div>
+                        <button class="borrow-btn" onclick="openBorrowModal('Vepra të Zgjedhura - Naim Frashëri', 'Naim Frashëri')">
+                            <i class="fas fa-hand-holding-heart"></i> Huazo
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Libri 5 -->
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #0F3460 0%, #16213E 100%);">
+                        <span class="book-spine"></span>
+                        <div class="book-title-overlay">Republika</div>
+                    </div>
+                    <div class="book-info">
+                        <h3>Republika</h3>
+                        <p class="author"><i class="fas fa-user-edit"></i> Platon</p>
+                        <p class="year"><i class="fas fa-calendar"></i> ~375 p.e.s.</p>
+                        <p class="summary">Dialog filozofik i famshëm që diskuton drejtësinë, shtetin ideal dhe natyrën e njeriut. Një nga veprat themelore të filozofisë perëndimore.</p>
+                        <div class="book-meta">
+                            <span class="category-tag filozofi">Filozofi</span>
+                            <span class="category-tag klasik">Klasik</span>
+                        </div>
+                        <button class="borrow-btn" onclick="openBorrowModal('Republika', 'Platon')">
+                            <i class="fas fa-hand-holding-heart"></i> Huazo
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Libri 6 -->
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #2D5016 0%, #3A6B1F 100%);">
+                        <span class="book-spine"></span>
+                        <div class="book-title-overlay">Kronikë në Gur</div>
+                    </div>
+                    <div class="book-info">
+                        <h3>Kronikë në Gur</h3>
+                        <p class="author"><i class="fas fa-user-edit"></i> Ismail Kadare</p>
+                        <p class="year"><i class="fas fa-calendar"></i> 1971</p>
+                        <p class="summary">Roman që përshkruan historinë e një qyteti shqiptar përmes kujtimeve të një guri, duke trajtuar temat e historisë dhe kujtesës kolektive.</p>
+                        <div class="book-meta">
+                            <span class="category-tag roman">Roman</span>
+                            <span class="category-tag letersi-shqiptare">Letërsi Shqiptare</span>
+                        </div>
+                        <button class="borrow-btn" onclick="openBorrowModal('Kronikë në Gur', 'Ismail Kadare')">
+                            <i class="fas fa-hand-holding-heart"></i> Huazo
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="view-all">
+                <a href="librat.html" class="secondary-button">Shiko të Gjithë Librat <i class="fas fa-books"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Info -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Orari</h3>
+                    <p>E Hënë - E Premte<br>08:00 - 14:00</p>
+                    <small>Mbyllur fundjavave</small>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Vendndodhja</h3>
+                    <p>Gjimnazi "Arif Halil Sulaj"<br>Mamuras, Shqipëri</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-qrcode"></i>
+                    <h3>Skano Kodin</h3>
+                    <div class="qr-placeholder">
+                        <i class="fas fa-qrcode fa-3x"></i>
+                        <small>Website-i ynë</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Biblioteka "Arif Halil Sulaj"</h4>
+                    <p>Promovimi i leximit dhe kulturës shqiptare për brezat e ardhshëm.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Lidhje të Shpejta</h4>
+                    <ul>
+                        <li><a href="librat.html">Katalogu</a></li>
+                        <li><a href="autoret.html">Autorët</a></li>
+                        <li><a href="rregullat.html">Rregullat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-envelope"></i> biblioteka@arifhalilsulaj.edu.al</p>
+                    <p><i class="fas fa-phone"></i> +355 XX XXX XXXX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gjimnazi "Arif Halil Sulaj" - Mamuras. Të gjitha të drejtat e rezervuara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Borrow Modal -->
+    <div id="borrowModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-hand-holding-heart"></i> Kërkesë Huazimi</h2>
+            <form id="borrowForm">
+                <div class="form-group">
+                    <label>Libri:</label>
+                    <input type="text" id="bookTitle" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Autori:</label>
+                    <input type="text" id="bookAuthor" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Emri juaj:</label>
+                    <input type="text" id="borrowerName" required placeholder="Shkruani emrin tuaj">
+                </div>
+                <div class="form-group">
+                    <label>Klasa:</label>
+                    <input type="text" id="borrowerClass" required placeholder="p.sh. XI-A">
+                </div>
+                <div class="form-group">
+                    <label>Email ose Numër Telefoni:</label>
+                    <input type="text" id="borrowerContact" required placeholder="Kontakt për njoftim">
+                </div>
+                <div class="form-group">
+                    <label>Data e kthimit të parashikuar:</label>
+                    <input type="date" id="returnDate" required>
+                </div>
+                <button type="submit" class="submit-btn">Dërgo Kërkesën</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

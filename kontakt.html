@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Biblioteka "Arif Halil Sulaj"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-section">
+                <div class="school-logo">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <div class="school-info">
+                    <h1>Gjimnazi "Arif Halil Sulaj"</h1>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Mamuras</p>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Kryefaqja</a></li>
+                    <li><a href="librat.html">Librat</a></li>
+                    <li><a href="autoret.html">Autorët</a></li>
+                    <li><a href="feedback.html">Komentet</a></li>
+                    <li><a href="kontakt.html" class="active">Kontakt</a></li>
+                    <li><a href="rregullat.html">Rregullat</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <div class="container">
+            <h1 class="page-title">Na Kontaktoni</h1>
+            <p class="page-subtitle">Jemi këtu për t'ju ndihmuar me çdo pyetje</p>
+
+            <div class="contact-layout">
+                <!-- Contact Info -->
+                <section class="contact-info-section">
+                    <div class="info-cards">
+                        <div class="info-card-large">
+                            <i class="fas fa-school"></i>
+                            <h3>Gjimnazi "Arif Halil Sulaj"</h3>
+                            <p>Biblioteka Shkollore</p>
+                        </div>
+
+                        <div class="info-card-large">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Adresa</h3>
+                            <p>Mamuras<br>Shqipëri</p>
+                        </div>
+
+                        <div class="info-card-large">
+                            <i class="fas fa-clock"></i>
+                            <h3>Orari i Punës</h3>
+                            <p><strong>E Hënë - E Premte:</strong><br>08:00 - 14:00</p>
+                            <p class="closed"><strong>Fundjava:</strong> Mbyllur</p>
+                        </div>
+
+                        <div class="info-card-large">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email</h3>
+                            <p>biblioteka@arifhalilsulaj.edu.al</p>
+                        </div>
+
+                        <div class="info-card-large">
+                            <i class="fas fa-phone"></i>
+                            <h3>Telefon</h3>
+                            <p>+355 XX XXX XXXX</p>
+                            <small>(Biblioteka)</small>
+                        </div>
+
+                        <div class="info-card-large qr-card">
+                            <i class="fas fa-qrcode fa-3x"></i>
+                            <h3>Skano për Website</h3>
+                            <div class="qr-code">
+                                <div class="qr-placeholder-large">
+                                    <i class="fas fa-qrcode"></i>
+                                    <span>QR Code</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h3>Na Ndiqni</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link instagram" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link twitter" aria-label="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact Form -->
+                <section class="contact-form-section">
+                    <div class="form-card">
+                        <h2><i class="fas fa-paper-plane"></i> Dërgo Mesazh</h2>
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName">Emri:</label>
+                                    <input type="text" id="contactName" required placeholder="Emri juaj">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactSurname">Mbiemri:</label>
+                                    <input type="text" id="contactSurname" required placeholder="Mbiemri juaj">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">Email:</label>
+                                <input type="email" id="contactEmail" required placeholder="email@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">Tema:</label>
+                                <select id="contactSubject" required>
+                                    <option value="">Zgjidhni temën...</option>
+                                    <option value="huazim">Informacion për Huazim</option>
+                                    <option value="sugjerim">Sugjerim Libri</option>
+                                    <option value="ankese">Ankesë</option>
+                                    <option value="përgjithshme">Pyetje e Përgjithshme</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Mesazhi:</label>
+                                <textarea id="contactMessage" rows="6" required placeholder="Shkruani mesazhin tuaj këtu..."></textarea>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-send"></i> Dërgo Mesazhin
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="map-section">
+                        <h3><i class="fas fa-map"></i> Vendndodhja</h3>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt fa-4x"></i>
+                            <p>Harta e Gjimnazit "Arif Halil Sulaj"</p>
+                            <small>Mamuras, Shqipëri</small>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Biblioteka "Arif Halil Sulaj"</h4>
+                    <p>Promovimi i leximit dhe kulturës shqiptare.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Lidhje të Shpejta</h4>
+                    <ul>
+                        <li><a href="index.html">Kryefaqja</a></li>
+                        <li><a href="librat.html">Librat</a></li>
+                        <li><a href="rregullat.html">Rregullat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-envelope"></i> biblioteka@arifhalilsulaj.edu.al</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gjimnazi "Arif Halil Sulaj" - Mamuras</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

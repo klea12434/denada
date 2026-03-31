@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huazo Libër | Biblioteka Gjimnazi "Arif Halil Sulaj"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="page-borrow">
+    <!-- Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="book-flip">
+                <div class="page"></div>
+                <div class="page"></div>
+                <div class="page"></div>
+            </div>
+            <p class="loader-text">Po përgatitet formulari...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo magnetic">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="glitch" data-text="BIBLIOTEKA">BIBLIOTEKA</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link"><span data-text="Kryesore">Kryesore</span></a></li>
+                <li><a href="librat.html" class="nav-link"><span data-text="Librat">Librat</span></a></li>
+                <li><a href="autoret.html" class="nav-link"><span data-text="Autorët">Autorët</span></a></li>
+                <li><a href="feedback.html" class="nav-link"><span data-text="Komente">Komente</span></a></li>
+                <li><a href="kontakt.html" class="nav-link"><span data-text="Kontakt">Kontakt</span></a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span class="line line-1"></span>
+                <span class="line line-2"></span>
+                <span class="line line-3"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Borrow Section -->
+    <section class="borrow-section">
+        <div class="borrow-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+
+        <div class="container">
+            <div class="borrow-container">
+                <div class="borrow-visual">
+                    <div class="book-preview-3d" id="bookPreview">
+                        <div class="preview-spine"></div>
+                        <div class="preview-cover">
+                            <span class="preview-title">Zgjidh një Libër</span>
+                            <span class="preview-author">Për të vazhduar</span>
+                        </div>
+                    </div>
+                    <div class="borrow-steps">
+                        <div class="step active" data-step="1">
+                            <div class="step-num">1</div>
+                            <div class="step-info">
+                                <h4>Zgjidh Librin</h4>
+                                <p>Selekto nga koleksioni</p>
+                            </div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-num">2</div>
+                            <div class="step-info">
+                                <h4>Plotëso të Dhënat</h4>
+                                <p>Të dhënat personale</p>
+                            </div>
+                        </div>
+                        <div class="step" data-step="3">
+                            <div class="step-num">3</div>
+                            <div class="step-info">
+                                <h4>Konfirmo</h4>
+                                <p>Dërgo kërkesën</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="borrow-form-wrapper">
+                    <div class="form-header">
+                        <h1>Huazo një Libër</h1>
+                        <p>Plotësoni formularin më poshtë për të kërkuar huazimin</p>
+                    </div>
+
+                    <form class="borrow-form" id="borrowForm">
+                        <!-- Step 1: Book Selection -->
+                        <div class="form-step active" data-step="1">
+                            <h3 class="step-title">Zgjidh Librin</h3>
+                            
+                            <div class="form-group floating-label">
+                                <select id="libri" name="libri" required onchange="updateBookPreview(this.value)">
+                                    <option value=""></option>
+                                    <option value="gjenerali" data-color="#8B4513" data-author="Ismail Kadare">Gjenerali i Ushtrisë së Vdekur</option>
+                                    <option value="1984" data-color="#1a1a2e" data-author="George Orwell">1984</option>
+                                    <option value="lahuta" data-color="#8B0000" data-author="Gjergj Fishta">Lahuta e Malcís</option>
+                                    <option value="krim" data-color="#4A0E4E" data-author="Fyodor Dostoevsky">Krim dhe Ndëshkim</option>
+                                    <option value="kronike" data-color="#2C3E50" data-author="Ismail Kadare">Kronikë në Gur</option>
+                                    <option value="njeriu-me-top" data-color="#556B2F" data-author="Dritëro Agolli">Njeriu me Top</option>
+                                    <option value="zylo" data-color="#FF6B6B" data-author="Dritëro Agolli">Shkëlqimi dhe Rënia e Shokut Zylo</option>
+                                    <option value="bageti" data-color="#228B22" data-author="Naim Frashëri">Bagëti e Bujqësi</option>
+                                    <option value="pride" data-color="#FFB6C1" data-author="Jane Austen">Pride and Prejudice</option>
+                                    <option value="pallati" data-color="#4A0E4E" data-author="Ismail Kadare">Pallati i Ëndrrave</option>
+                                    <option value="dimri" data-color="#1e3c72" data-author="Ismail Kadare">Dimri i Madh</option>
+                                    <option value="republica" data-color="#2F4F4F" data-author="Platon">Republica</option>
+                                </select>
+                                <label for="libri">Libri që dëshironi të huazoni</label>
+                                <div class="input-line"></div>
+                            </div>
+
+                            <div class="selected-book-info" id="selectedBookInfo">
+                                <div class="info-placeholder">
+                                    <i class="fas fa-book"></i>
+                                    <p>Zgjidhni një libër për të parë detajet</p>
+                                </div>
+                            </div>
+
+                            <button type="button" class="btn btn-glow btn-large btn-full" onclick="nextStep(2)">
+                                <span>Vazhdo</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <!-- Step 2: Personal Info -->
+                        <div class="form-step" data-step="2">
+                            <h3 class="step-title">Të Dhënat Tuaja</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group floating-label">
+                                    <input type="text" id="emri" name="emri" required placeholder=" ">
+                                    <label for="emri">Emri</label>
+                                    <div class="input-line"></div>
+                                </div>
+                                <div class="form-group floating-label">
+                                    <input type="text" id="mbiemri" name="mbiemri" required placeholder=" ">
+                                    <label for="mbiemri">Mbiemri</label>
+                                    <div class="input-line"></div>
+                                </div>
+                            </div>
+
+                            <div class="form-group floating-label">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Email</label>
+                                <div class="input-line"></div>
+                            </div>
+
+                            <div class="form-group floating-label">
+                                <select id="klasa" name="klasa" required>
+                                    <option value=""></option>
+                                    <option value="10">Viti I (10)</option>
+                                    <option value="11">Viti II (11)</option>
+                                    <option value="12">Viti III (12)</option>
+                                    <option value="mesues">Mësues</option>
+                                    <option value="tjetër">Tjetër</option>
+                                </select>
+                                <label for="klasa">Viti / Statusi</label>
+                                <div class="input-line"></div>
+                            </div>
+
+                            <div class="form-group floating-label">
+                                <input type="date" id="data" name="data" required placeholder=" ">
+                                <label for="data">Data e Marrjes</label>
+                                <div class="input-line"></div>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" required>
+                                    <span class="checkmark"></span>
+                                    <span class="checkbox-text">Pranoj rregullat e huazimit dhe kam lexuar udhëzimet</span>
+                                </label>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline" onclick="prevStep(1)">
+                                    <i class="fas fa-arrow-left"></i>
+                                    <span>Prapa</span>
+                                </button>
+                                <button type="button" class="btn btn-glow" onclick="nextStep(3)">
+                                    <span>Vazhdo</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Confirmation -->
+                        <div class="form-step" data-step="3">
+                            <h3 class="step-title">Konfirmimi</h3>
+                            
+                            <div class="confirmation-summary">
+                                <div class="summary-item">
+                                    <span class="sum-label">Libri:</span>
+                                    <span class="sum-value" id="confirmBook">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="sum-label">Autori:</span>
+                                    <span class="sum-value" id="confirmAuthor">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="sum-label">Huazuesi:</span>
+                                    <span class="sum-value" id="confirmName">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="sum-label">Data e Marrjes:</span>
+                                    <span class="sum-value" id="confirmDate">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="sum-label">Afati i Kthimit:</span>
+                                    <span class="sum-value highlight" id="confirmReturn">-</span>
+                                </div>
+                            </div>
+
+                            <div class="notice-box">
+                                <i class="fas fa-info-circle"></i>
+                                <p>Pasi të dërgoni kërkesën, administratori do ta shqyrtojë dhe do t'ju kontaktojë brenda 24 orëve për konfirmimin.</p>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline" onclick="prevStep(2)">
+                                    <i class="fas fa-arrow-left"></i>
+                                    <span>Prapa</span>
+                                </button>
+                                <button type="submit" class="btn btn-glow btn-large">
+                                    <span>Dërgo Kërkesën</span>
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal-premium">
+        <div class="modal-content-premium success-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+                <div class="success-ring"></div>
+            </div>
+            <h2>Kërkesa u Dërgua!</h2>
+            <p>Kërkesa juaj për huazim është regjistruar me sukses. Administratori do t'ju kontaktojë së shpejti.</p>
+            <div class="success-details">
+                <p><strong>Numri i Kërkesës:</strong> <span id="requestNumber">#2026001</span></p>
+            </div>
+            <a href="index.html" class="btn btn-glow btn-large">Kthehu në Kryesore</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-premium minimal">
+        <div class="container">
+            <div class="footer-bottom-premium">
+                <p>&copy; 2026 Biblioteka Gjimnazi "Arif Halil Sulaj" — Mamuras</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
